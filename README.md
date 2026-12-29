@@ -13,6 +13,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/LakshyaLuthra/DSA_in_cpp/tree/master/0001-two-sum) |
+| [0078-subsets](https://github.com/LakshyaLuthra/DSA_in_cpp/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/LakshyaLuthra/DSA_in_cpp/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/LakshyaLuthra/DSA_in_cpp/tree/master/0118-pascals-triangle) |
 | [0496-next-greater-element-i](https://github.com/LakshyaLuthra/DSA_in_cpp/tree/master/0496-next-greater-element-i) |
@@ -123,4 +124,12 @@
 |  |
 | ------- |
 | [0118-pascals-triangle](https://github.com/LakshyaLuthra/DSA_in_cpp/tree/master/0118-pascals-triangle) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/LakshyaLuthra/DSA_in_cpp/tree/master/0078-subsets) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/LakshyaLuthra/DSA_in_cpp/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
